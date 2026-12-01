@@ -29,5 +29,7 @@ Known limitations, left as they are:
 - Email format and duplicate emails are not checked.
 - Values are stored as sent, including surrounding spaces.
 - `Number()` accepts ids such as `1.0` and `0x1` as user 1, as `GET /users/:id` does.
-- Malformed JSON gets Express's default HTML 400 and logs a stack trace, not a `{ error }` body.
+- Malformed JSON gets Express's default HTML 400, not a `{ error }` body. Outside production that page includes the stack trace.
 - `POST /users` is still looser than `PUT` and accepts numbers and blank strings.
+
+A second pass with Claude Code's `/code-review` before pushing found no bugs needing a fix. The items it raised are covered by the limitations above. The error page and the id and `POST` behaviour come from existing code, so changing them is outside this change.
