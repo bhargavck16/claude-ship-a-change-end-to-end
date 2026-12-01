@@ -8,7 +8,7 @@ Both `name` and `email` must be strings that are not blank, otherwise the respon
 
 ## Model
 
-Claude Sonnet 5.5, the model used for this session.
+Claude Sonnet 5.5. The change is small, well specified and covered by existing tests, so it suited planning, building and reviewing it.
 
 ## Commits
 
